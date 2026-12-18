@@ -1,0 +1,40 @@
+# Notas internas (LEIA-ME, guias de edição)
+LEIA-ME*
+leia-me*
+COMO-EDITAR.md
+*.txt
+!robots.txt
+
+# Contratos, orçamentos e documentos de clientes
+*.docx
+*.doc
+*.xlsx
+*.xls
+*.pdf
+*.csv
+contratos/
+orcamentos/
+_privado/
+
+# Fotos originais e pacotes
+*.zip
+*.rar
+*.7z
+*.heic
+*.HEIC
+*.psd
+originais/
+
+# Senhas e chaves
+.env
+.env.*
+*.key
+*.pem
+
+# Lixo do sistema e de editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+~$*

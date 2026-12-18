@@ -1,915 +1,501 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Zatti Ambientes Planejados | Design e Funcionalidade Sob Medida</title>
-  <link rel="icon" href="./img/imagem-web-zatti.webp" type="image/x-icon">
-  
-  
-  <script src="https://cdn.tailwindcss.com"></script>
-  
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-  
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ["Inter", "sans-serif"],
-            serif: ["Playfair Display", "serif"],
+  <head>
+    <script>document.documentElement.classList.add("js");</script>
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <title>
+      Zatti Ambientes Planejados | Móveis Planejados de Alto Padrão em Curitiba
+      e Região
+    </title>
+    <meta
+      content="Móveis planejados de alto padrão com sede em Curitiba e projetos em outras cidades e estados. Projeto 3D, MDF 15/18mm, ferragens com amortecimento e garantia."
+      name="description"
+    />
+    <link href="https://www.zattiambientes.com.br/" rel="canonical" />
+    <meta content="#ECEAE5" name="theme-color" />
+    <link
+      href="/img/imagem-web-zatti.webp"
+      rel="icon"
+      type="image/webp"
+    />
+    <meta content="pt_BR" property="og:locale" />
+    <meta content="website" property="og:type" />
+    <meta content="Zatti Ambientes Planejados" property="og:site_name" />
+    <meta
+      content="Zatti Ambientes Planejados | Móveis planejados de alto padrão em Curitiba e outros estados"
+      property="og:title"
+    />
+    <meta
+      content="Móveis planejados de alto padrão com sede em Curitiba e projetos em outras cidades e estados. Projeto 3D, MDF 15/18mm, ferragens com amortecimento e garantia."
+      property="og:description"
+    />
+    <meta content="https://www.zattiambientes.com.br/" property="og:url" />
+    <meta
+      content="https://www.zattiambientes.com.br/img/capas/og-zatti-real.jpg"
+      property="og:image"
+    />
+    <meta content="summary_large_image" name="twitter:card" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@context": "https://schema.org",
+            "@type": "FurnitureStore",
+            "@id": "https://www.zattiambientes.com.br/#empresa",
+            "name": "Zatti Ambientes Planejados",
+            "url": "https://www.zattiambientes.com.br/",
+            "description": "Móveis planejados de alto padrão com sede em Curitiba e projetos em outras cidades e estados. Projetos 3D, fabricação em fábrica parceira, instalação e acompanhamento pós-venda.",
+            "image": "https://www.zattiambientes.com.br/img/capas/og-zatti-real.jpg",
+            "telephone": "+55 41 99645-2421",
+            "email": "zattiambientesplanejados@gmail.com",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Av. Vereador Toaldo Túlio, 2532 - Sala 01, São Braz",
+              "addressLocality": "Curitiba",
+              "addressRegion": "PR",
+              "addressCountry": "BR"
+            },
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": [
+                  "Monday",
+                  "Tuesday",
+                  "Wednesday",
+                  "Thursday",
+                  "Friday"
+                ],
+                "opens": "09:00",
+                "closes": "19:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": "Saturday",
+                "opens": "09:00",
+                "closes": "12:00"
+              }
+            ],
+            "sameAs": [
+              "https://www.instagram.com/zattiambientesplanejados/",
+              "https://www.facebook.com/p/Zatti-Ambientes-Planejados-61577355928391/"
+            ],
+            "logo": "https://www.zattiambientes.com.br/img/imagem-web-zatti.webp",
+            "areaServed": [
+              { "@type": "City", "name": "Curitiba" },
+              {
+                "@type": "AdministrativeArea",
+                "name": "Região Metropolitana de Curitiba" }, { "@type": "Country", "name": "Brasil"
+              }
+            ]
           },
-          colors: {
-            stone: {
-              50: '#fafaf9',
-              100: '#f5f5f4',
-              200: '#e7e5e4',
-              300: '#d6d3d1',
-              400: '#a8a29e',
-              500: '#78716c',
-              600: '#57534e',
-              700: '#44403c',
-              800: '#292524',
-              900: '#1c1917',
-            }
-          },
-          animation: {
-            marquee: 'marquee 40s linear infinite',
-          },
-          keyframes: {
-            marquee: {
-              '0%': { transform: 'translateX(0)' },
-              '100%': { transform: 'translateX(-50%)' },
-            }
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "Móveis Planejados em Curitiba sob Medida | Zatti",
+            "url": "https://www.zattiambientes.com.br/",
+            "description": "Móveis sob medida em Curitiba e região, com projeto 3D, fabricação em fábrica parceira e o mesmo consultor do primeiro contato ao pós-venda. Conheça a Zatti.",
+            "publisher": { "@id": "https://www.zattiambientes.com.br/#empresa" }
           }
-        }
+        ]
       }
-    }
-  </script>
-  
-  <style>
-    /* Estilos globais básicos e animações */
-    html { scroll-behavior: smooth; }
-    body {
-      background-color: #fafaf9; /* stone-50 */
-      color: #1c1917; /* stone-900 */
-    }
-    
-    /* Reveal on Scroll */
-    .fade-up {
-      opacity: 0;
-      transform: translateY(30px);
-      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
-    }
-    .fade-up.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-    .delay-100 { transition-delay: 100ms; }
-    .delay-200 { transition-delay: 200ms; }
-    .delay-300 { transition-delay: 300ms; }
-
-    /* Esconder scrollbar na área do marquee */
-    .hide-scrollbar::-webkit-scrollbar { display: none; }
-    .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-
-    /* Efeito de desenho da Logo (Splash Screen) */
-    .loader-container {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .zatti-svg-logo text {
-      fill: transparent;
-      stroke: #fafaf9; /* Cor branca/stone-50 */
-      stroke-width: 1.5px;
-      stroke-dasharray: 40px; /* Tamanho do traço */
-      /* A animação faz o traço andar e depois preenche de branco */
-      animation: 
-        drawLogo 3s linear infinite,
-        fillLogo 1.5s ease-in-out 1.5s forwards; 
-    }
-
-    @keyframes drawLogo {
-      0% { stroke-dashoffset: 0px; }
-      100% { stroke-dashoffset: 400px; /* 10x o valor do dasharray */ }
-    }
-
-    @keyframes fillLogo {
-      0% { fill: transparent; }
-      100% { fill: #fafaf9; stroke-width: 0; } /* Preenche de branco e tira a borda */
-    }
-
-  </style>
-</head>
-<body class="font-sans selection:bg-stone-200">
-
-  <div id="splash-screen" class="fixed inset-0 z-[100] bg-stone-900 flex items-center justify-center transition-opacity duration-1000 ease-in-out">
-    <div class="loader-container">
-      
-      <svg class="zatti-svg-logo" xmlns="http://www.w3.org/2000/svg" width="250" height="100" viewBox="0 0 250 100">
-        <text x="50%" y="50%" dominant-baseline="central" text-anchor="middle" font-family="'Playfair Display', serif" font-size="72" font-weight="600" letter-spacing="-1">
-          ZATTI
-        </text>
-      </svg>
-      
-      <span class="text-sm font-medium text-stone-400 uppercase tracking-widest mt-2 fade-up delay-300 visible">Ambientes Planejados</span>
-    </div>
-  </div>
-
-  <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-white/80 backdrop-blur-md border-b border-stone-200">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex justify-between items-center h-20">
-        <a href="#inicio" class="flex-shrink-0 flex items-center">
-          <span class="font-serif text-2xl font-bold tracking-tight text-stone-900">ZATTI</span>
-          <span class="ml-2 text-sm font-medium text-stone-500 uppercase tracking-widest hidden sm:block">Ambientes Planejados</span>
-        </a>
-
-        <div class="hidden md:flex space-x-8 items-center">
-          <a href="#inicio" class="text-stone-600 hover:text-stone-900 font-medium text-sm transition-colors">Início</a>
-          <a href="#sobre" class="text-stone-600 hover:text-stone-900 font-medium text-sm transition-colors">Sobre</a>
-          <a href="#servicos" class="text-stone-600 hover:text-stone-900 font-medium text-sm transition-colors">Processo</a>
-          <a href="#portfolio" class="text-stone-600 hover:text-stone-900 font-medium text-sm transition-colors">Portfólio</a>
-          <a href="#contato" class="bg-stone-900 text-white px-5 py-2.5 rounded-sm font-medium text-sm hover:bg-stone-800 transition-colors flex items-center">
-            Fale Conosco
-          </a>
-        </div>
-
-        <div class="md:hidden flex items-center">
-          <button id="mobile-menu-btn" class="text-stone-900 p-2 focus:outline-none">
-            <svg id="icon-menu" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
-            <svg id="icon-close" class="hidden" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..600&amp;display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Libre+Baskerville&amp;text=ZATTI&amp;display=swap"
+    />
+    <link rel="stylesheet" href="/css/style.css?v=20" />
+    <script defer src="/js/analytics-config.js"></script>
+    <script defer src="/js/projetos-dados.js?v=14"></script>
+    <script defer src="/js/avaliacoes-dados.js?v=14"></script>
+    <script defer src="/js/galeria.js?v=16"></script>
+    <script defer src="/js/main.js?v=16"></script>
+  </head>
+  <body class="home">
+    <a class="skip" href="#main">Ir para o conteúdo</a>
+    <header class="site-header">
+      <div class="wrap header-bar">
+        <a
+          class="brand"
+          href="/"
+          aria-label="Zatti Ambientes Planejados, página inicial"
+          ><span class="wordmark">ZATTI</span
+          ><span class="brand-sub">Ambientes Planejados</span></a
+        >
+        <nav class="nav" id="navigation" aria-label="Navegação principal">
+          <ul class="nav-list">
+            <li><a href="/projetos/">Projetos</a></li>
+            <li><a href="/sobre/">Sobre</a></li>
+            <li><a href="/contato/">Contato</a></li>
+          </ul>
+          <div class="nav-extra">
+            <a href="tel:+5541996452421" data-event="phone_click"
+              >(41) 99645-2421</a
+            ><span>Atendimento com hora marcada no São Braz, Curitiba</span>
+          </div>
+        </nav>
+        <div class="header-actions">
+          <a
+            class="header-wa" href="#contato"
+            data-event="quote_click"
+            data-location="header" data-to-contact><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M20 11.5a8 8 0 0 1-11.7 7.1L4 20l1.4-4.3A8 8 0 1 1 20 11.5Z"
+              />
+              <path d="M9 8.2c.4 3.4 2.1 5.1 5.6 5.6" /></svg
+            ><span>Orçamento</span></a
+          ><button
+            class="menu-toggle"
+            id="menu-toggle"
+            type="button"
+            aria-controls="navigation"
+            aria-expanded="false"
+          >
+            <span class="label">Menu</span
+            ><span class="bars" aria-hidden="true"></span>
           </button>
         </div>
       </div>
-    </div>
-
-    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-stone-200 shadow-lg">
-      <div class="px-4 pt-2 pb-6 space-y-1 flex flex-col">
-        <a href="#inicio" class="mobile-link block px-3 py-3 text-stone-600 font-medium border-b border-stone-100">Início</a>
-        <a href="#sobre" class="mobile-link block px-3 py-3 text-stone-600 font-medium border-b border-stone-100">Sobre</a>
-        <a href="#servicos" class="mobile-link block px-3 py-3 text-stone-600 font-medium border-b border-stone-100">Processo</a>
-        <a href="#portfolio" class="mobile-link block px-3 py-3 text-stone-600 font-medium border-b border-stone-100">Portfólio</a>
-        <a href="#contato" class="mobile-link block mt-4 mx-3 bg-stone-900 text-white text-center px-4 py-3 rounded-sm font-medium">Fale Conosco</a>
-      </div>
-    </div>
-  </nav>
-
-  <section id="inicio" class="relative min-h-screen flex items-center pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
-    <div class="absolute inset-0 z-0">
-      <img src="./img/bg-hero.webp" alt="Interior moderno" class="w-full h-full object-cover" />
-      <div class="absolute inset-0 bg-stone-900/50"></div>
-    </div>
-
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
-      <div class="lg:w-1/2 lg:pr-16">
-        <div class="fade-up">
-          <h1 class="font-serif text-4xl md:text-5xl lg:text-6xl font-semibold leading-tight text-white mb-6">
-            Você sonha,     
-          </h1>
-          <h1 class="font-serif text-4xl md:text-5xl lg:text-6xl font-semibold leading-tight text-white mb-6">
-            a gente realiza.       
-          </h1>
+    </header>
+    <main id="main">
+      <section class="hero">
+        <div class="hero-frame">
+          <img
+            src="/img/capas/sala-integrada.webp"
+            srcset="
+              /img/capas/sala-integrada-760.webp 760w,
+              /img/capas/sala-integrada.webp 1600w
+            "
+            sizes="100vw"
+            width="1600"
+            height="1200"
+            alt="Sala integrada com cozinha, painel de TV e marcenaria sob medida"
+            fetchpriority="high"
+          />
         </div>
-        <div class="fade-up delay-100">
-          <p class="text-lg text-stone-200 mb-8 max-w-lg leading-relaxed">
-            Unimos design, funcionalidade e qualidade para criar ambientes planejados que refletem seu estilo de vida e personalidade.
+        <div class="hero-body">
+          <h1>Sob medida, até o último detalhe.</h1>
+          <div class="hero-side">
+            <p class="lead">
+              Móveis planejados de alto padrão em Curitiba, Região Metropolitana e outros estados: cozinhas, dormitórios, salas, banheiros e áreas gourmet sob medida, com projeto 3D e acabamento fino.
+            </p>
+            <div class="actions">
+              <a class="btn btn-line" href="#portfolio"><span>Ver portfólio</span></a
+              ><a class="btn" href="#contato" data-event="quote_click" data-location="hero" data-to-contact><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8 8 0 0 1-11.7 7.1L4 20l1.4-4.3A8 8 0 1 1 20 11.5Z" /><path d="M9 8.2c.4 3.4 2.1 5.1 5.6 5.6" /></svg><span>Pedir orçamento</span></a>
+            </div>
+          </div>
+          <p class="hero-meta">
+            <span>Curitiba e outros estados</span
+            ><span>Sala integrada, projeto Zatti</span>
           </p>
         </div>
-        <div class="fade-up delay-200 flex flex-col sm:flex-row gap-4">
-          <a href="#portfolio" class="bg-white text-stone-900 px-8 py-4 rounded-sm font-medium text-center hover:bg-stone-100 transition-colors">
-            Ver Portfólio
-          </a>
-          <a href="#contato" class="border border-white/40 text-white backdrop-blur-sm px-8 py-4 rounded-sm font-medium text-center hover:bg-white/10 transition-colors">
-            Solicitar Orçamento
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
+      </section>
 
-  <section id="sobre" class="py-20 bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
-        <div class="fade-up">
-          <img src="./img/porque-a-zatti.webp" alt="Nossa marcenaria" class="rounded-sm shadow-xl w-full" />
-        </div>
-        <div>
-          <span class="text-stone-500 font-medium tracking-wider uppercase text-sm mb-3 block">Excelência em cada detalhe</span>
-          <h2 class="font-serif text-3xl md:text-4xl font-semibold text-stone-900 mb-6">
-            Por que escolher a Zatti Ambientes?
-          </h2>
-          <div class="space-y-6 mt-8">
-            
-            <div class="fade-up delay-100 flex items-start">
-              <svg class="text-stone-400 mt-1 mr-3 flex-shrink-0" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg>
-              <div>
-                <h5 class="font-medium text-stone-900">Projetos Personalizados</h5>
-                <p class="text-sm text-stone-500 mt-1">Design pensado exatamente para o seu espaço e rotina.</p>
-              </div>
-            </div>
-
-            <div class="fade-up delay-200 flex items-start">
-              <svg class="text-stone-400 mt-1 mr-3 flex-shrink-0" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg>
-              <div>
-                <h5 class="font-medium text-stone-900">Materiais Premium</h5>
-                <p class="text-sm text-stone-500 mt-1">Trabalhamos com os melhores fornecedores e ferragens do mercado.</p>
-              </div>
-            </div>
-
-            <div class="fade-up delay-300 flex items-start">
-              <svg class="text-stone-400 mt-1 mr-3 flex-shrink-0" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg>
-              <div>
-                <h5 class="font-medium text-stone-900">Atenção aos Detalhes</h5>
-                <p class="text-sm text-stone-500 mt-1">Acabamento minucioso em cada milímetro.</p>
-              </div>
-            </div>
-
-            <div class="fade-up delay-300 flex items-start">
-              <svg class="text-stone-400 mt-1 mr-3 flex-shrink-0" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-              
-              <div>
-                <h5 class="font-medium text-stone-900">Clientes Satisfeitos</h5>
-                <p class="text-sm text-stone-500 mt-1 mb-3">Dê uma olhada no que os clientes dizem sobre nossos projetos.</p>
-                
-                <a href="#depoimentos" class="inline-block px-4 py-2 text-sm font-medium rounded-sm transition-colors bg-white text-stone-700 border border-stone-300 hover:bg-stone-100 hover:text-stone-900">
-                  Ver Avaliações
-                </a>
-              </div>
-            </div>
-
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="servicos" class="py-20 bg-stone-900 text-stone-100">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center mb-16 fade-up">
-        <h2 class="font-serif text-3xl md:text-4xl font-semibold mb-4 text-white">Nosso Processo</h2>
-        <p class="text-stone-400 max-w-2xl mx-auto">Do primeiro contato até a entrega das chaves, garantimos tranquilidade e profissionalismo.</p>
-      </div>
-
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-        <div class="fade-up p-6 bg-stone-800 rounded-sm border border-stone-700">
-          <span class="text-stone-500 font-serif text-4xl mb-4 block">01</span>
-          <h4 class="text-xl font-medium mb-2 text-white">Atendimento</h4>
-          <p class="text-stone-400 text-sm">Entendemos suas necessidades, gostos e o orçamento para alinhar expectativas.</p>
-        </div>
-        <div class="fade-up delay-100 p-6 bg-stone-800 rounded-sm border border-stone-700">
-          <span class="text-stone-500 font-serif text-4xl mb-4 block">02</span>
-          <h4 class="text-xl font-medium mb-2 text-white">Projeto 3D</h4>
-          <p class="text-stone-400 text-sm">Apresentamos um modelo realista para visualização e eventuais ajustes antes da produção.</p>
-        </div>
-        <div class="fade-up delay-200 p-6 bg-stone-800 rounded-sm border border-stone-700">
-          <span class="text-stone-500 font-serif text-4xl mb-4 block">03</span>
-          <h4 class="text-xl font-medium mb-2 text-white">Fabricação</h4>
-          <p class="text-stone-400 text-sm">Produção com maquinário de precisão e materiais de alto padrão, garantindo acabamento perfeito.</p>
-        </div>
-        <div class="fade-up delay-300 p-6 bg-stone-800 rounded-sm border border-stone-700">
-          <span class="text-stone-500 font-serif text-4xl mb-4 block">04</span>
-          <h4 class="text-xl font-medium mb-2 text-white">Montagem</h4>
-          <p class="text-stone-400 text-sm">Instalação realizada por equipe própria especializada, com limpeza e cuidado com o seu lar.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="portfolio" class="py-20 bg-stone-50">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 fade-up">
-        <div>
-          <h2 class="font-serif text-3xl md:text-4xl font-semibold text-stone-900 mb-4">Projetos Recentes</h2>
-          <p class="text-stone-600">Inspire-se com alguns dos ambientes que transformamos.</p>
-        </div>
-        
-        <div class="mt-6 md:mt-0 flex flex-wrap gap-2" id="portfolio-filters">
-          <button data-filter="Todos" class="filter-btn px-4 py-2 text-sm font-medium rounded-sm transition-colors bg-stone-900 text-white">Todos</button>
-          <button data-filter="Cozinhas" class="filter-btn px-4 py-2 text-sm font-medium rounded-sm transition-colors bg-white text-stone-600 border border-stone-200 hover:border-stone-400">Cozinhas</button>
-          <button data-filter="Salas" class="filter-btn px-4 py-2 text-sm font-medium rounded-sm transition-colors bg-white text-stone-600 border border-stone-200 hover:border-stone-400">Salas</button>
-          <button data-filter="Dormitorios" class="filter-btn px-4 py-2 text-sm font-medium rounded-sm transition-colors bg-white text-stone-600 border border-stone-200 hover:border-stone-400">Dormitorios</button>
-          <button data-filter="Studios" class="filter-btn px-4 py-2 text-sm font-medium rounded-sm transition-colors bg-white text-stone-600 border border-stone-200 hover:border-stone-400">Studios</button>
-          <button data-filter="Corporativo" class="filter-btn px-4 py-2 text-sm font-medium rounded-sm transition-colors bg-white text-stone-600 border border-stone-200 hover:border-stone-400">Corporativo</button>
-        </div>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="portfolio-grid">
-        <div class="portfolio-item fade-up group relative overflow-hidden rounded-sm bg-stone-200 aspect-[4/3]" data-category="Salas">
-          <img src="./img/sala-01.webp" alt="Sala" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
-          <div class="absolute inset-0 bg-stone-900/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-            <span class="text-stone-300 text-sm uppercase tracking-wider font-medium">Salas</span>
-            <h3 class="text-white text-xl font-serif font-medium mt-1">Sala integrada</h3>
-          </div>
-        </div>
-        <div class="portfolio-item fade-up delay-100 group relative overflow-hidden rounded-sm bg-stone-200 aspect-[4/3]" data-category="Salas">
-          <img src="./img/sala-02.webp" alt="Sala" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
-          <div class="absolute inset-0 bg-stone-900/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-            <span class="text-stone-300 text-sm uppercase tracking-wider font-medium">Salas</span>
-            <h3 class="text-white text-xl font-serif font-medium mt-1">Sala de Estar</h3>
-          </div>
-        </div>
-        <div class="portfolio-item fade-up delay-200 group relative overflow-hidden rounded-sm bg-stone-200 aspect-[4/3]" data-category="Salas">
-          <img src="./img/sala-03.webp" alt="Sala" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
-          <div class="absolute inset-0 bg-stone-900/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-            <span class="text-stone-300 text-sm uppercase tracking-wider font-medium">Salas</span>
-            <h3 class="text-white text-xl font-serif font-medium mt-1">Home Theater</h3>
-          </div>
-        </div>
-
-
-
-        <div class="portfolio-item fade-up group relative overflow-hidden rounded-sm bg-stone-200 aspect-[4/3]" data-category="Cozinhas">
-          <img src="./img/cozinha-01.webp" alt="Escritório Executivo" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
-          <div class="absolute inset-0 bg-stone-900/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-            <span class="text-stone-300 text-sm uppercase tracking-wider font-medium">Cozinhas</span>
-            <h3 class="text-white text-xl font-serif font-medium mt-1">Cozinha Executiva</h3>
-          </div>
-        </div>
-        <div class="portfolio-item fade-up delay-100 group relative overflow-hidden rounded-sm bg-stone-200 aspect-[4/3]" data-category="Cozinhas">
-          <img src="./img/cozinha-02.webp" alt="Cozinha Gourmet" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
-          <div class="absolute inset-0 bg-stone-900/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-            <span class="text-stone-300 text-sm uppercase tracking-wider font-medium">Cozinhas</span>
-            <h3 class="text-white text-xl font-serif font-medium mt-1">Cozinha Gourmet</h3>
-          </div>
-        </div>
-        <div class="portfolio-item fade-up delay-200 group relative overflow-hidden rounded-sm bg-stone-200 aspect-[4/3]" data-category="Cozinhas">
-          <img src="./img/cozinha-03.webp" alt="Cozinha Moderna" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
-          <div class="absolute inset-0 bg-stone-900/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-            <span class="text-stone-300 text-sm uppercase tracking-wider font-medium">Cozinhas</span>
-            <h3 class="text-white text-xl font-serif font-medium mt-1">Cozinha Moderna</h3>
-          </div>
-        </div>
-
-
-
-        <div class="portfolio-item fade-up delay-200 group relative overflow-hidden rounded-sm bg-stone-200 aspect-[4/3]" data-category="Dormitorios">
-          <img src="./img/quarto-01.webp" alt="Dormitorio de criança" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
-          <div class="absolute inset-0 bg-stone-900/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-            <span class="text-stone-300 text-sm uppercase tracking-wider font-medium">Dormitorios</span>
-            <h3 class="text-white text-xl font-serif font-medium mt-1">Dormitorio de criança</h3>
-          </div>
-        </div>
-        <div class="portfolio-item fade-up delay-200 group relative overflow-hidden rounded-sm bg-stone-200 aspect-[4/3]" data-category="Dormitorios">
-          <img src="./img/quarto-02.webp" alt="Suíte Master" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
-          <div class="absolute inset-0 bg-stone-900/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-            <span class="text-stone-300 text-sm uppercase tracking-wider font-medium">Dormitorios</span>
-            <h3 class="text-white text-xl font-serif font-medium mt-1">Suíte Master</h3>
-          </div>
-        </div>
-        <div class="portfolio-item fade-up delay-200 group relative overflow-hidden rounded-sm bg-stone-200 aspect-[4/3]" data-category="Dormitorios">
-          <img src="./img/quarto-03.webp" alt="Dormitorio de praia" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
-          <div class="absolute inset-0 bg-stone-900/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-            <span class="text-stone-300 text-sm uppercase tracking-wider font-medium">Dormitorios</span>
-            <h3 class="text-white text-xl font-serif font-medium mt-1">Dormitorio de praia</h3>
-          </div>
-        </div>
-
-
-
-        <div class="portfolio-item fade-up delay-200 group relative overflow-hidden rounded-sm bg-stone-200 aspect-[4/3]" data-category="Studios">
-          <img src="./img/studio-01.webp" alt="Sala de Estar" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
-          <div class="absolute inset-0 bg-stone-900/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-            <span class="text-stone-300 text-sm uppercase tracking-wider font-medium">Studio</span>
-            <h3 class="text-white text-xl font-serif font-medium mt-1">Studio Gourmet</h3>
-          </div>
-        </div>
-        <div class="portfolio-item fade-up delay-200 group relative overflow-hidden rounded-sm bg-stone-200 aspect-[4/3]" data-category="Studios">
-          <img src="./img/studio-02.webp" alt="Sala de Estar" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
-          <div class="absolute inset-0 bg-stone-900/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-            <span class="text-stone-300 text-sm uppercase tracking-wider font-medium">Studio</span>
-            <h3 class="text-white text-xl font-serif font-medium mt-1">Studio Completo</h3>
-          </div>
-        </div>
-        <div class="portfolio-item fade-up delay-200 group relative overflow-hidden rounded-sm bg-stone-200 aspect-[4/3]" data-category="Studios">
-          <img src="./img/studio-03.webp" alt="Sala de Estar" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
-          <div class="absolute inset-0 bg-stone-900/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-            <span class="text-stone-300 text-sm uppercase tracking-wider font-medium">Studio</span>
-            <h3 class="text-white text-xl font-serif font-medium mt-1">Studio Moderno</h3>
-          </div>
-        </div>
-
-
-
-        <div class="portfolio-item fade-up delay-200 group relative overflow-hidden rounded-sm bg-stone-200 aspect-[4/3]" data-category="Corporativo">
-          <img src="./img/corporativo-01.webp" alt="Sala de Estar" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
-          <div class="absolute inset-0 bg-stone-900/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-            <span class="text-stone-300 text-sm uppercase tracking-wider font-medium">Corporativo</span>
-            <h3 class="text-white text-xl font-serif font-medium mt-1">Banho e Tosa</h3>
-          </div>
-        </div>
-        <div class="portfolio-item fade-up delay-200 group relative overflow-hidden rounded-sm bg-stone-200 aspect-[4/3]" data-category="Corporativo">
-          <img src="./img/corporativo-02.webp" alt="Sala de Estar" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
-          <div class="absolute inset-0 bg-stone-900/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-            <span class="text-stone-300 text-sm uppercase tracking-wider font-medium">Corporativo</span>
-            <h3 class="text-white text-xl font-serif font-medium mt-1">Loja de Automóveis</h3>
-          </div>
-        </div>
-        <div class="portfolio-item fade-up delay-200 group relative overflow-hidden rounded-sm bg-stone-200 aspect-[4/3]" data-category="Corporativo">
-          <img src="./img/bg-hero.webp" alt="Sala de Estar" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
-          <div class="absolute inset-0 bg-stone-900/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-            <span class="text-stone-300 text-sm uppercase tracking-wider font-medium">Corporativo</span>
-            <h3 class="text-white text-xl font-serif font-medium mt-1">Escritório Home-office</h3>
-          </div>
-        </div>
-
-
-
-      </div>
-    </div>
-    <div class="mt-16 text-center fade-up delay-300">
-        <a href="https://www.instagram.com/zattiambientesplanejados/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-stone-600 hover:text-stone-900 font-medium transition-colors group">
-          <span class="underline underline-offset-8 decoration-stone-300 group-hover:decoration-stone-900 transition-colors duration-300">
-            Veja mais projetos em nosso Instagram
-          </span>
-          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ml-2 transform group-hover:translate-x-1 transition-transform duration-300"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-        </a>
-      </div>
-
-</div> <div class="mt-12 flex flex-col sm:flex-row justify-center items-center gap-4 fade-up delay-200">
-        <button id="load-more-btn" class="hidden px-8 py-3 w-full sm:w-auto text-sm font-medium rounded-sm transition-colors bg-white text-stone-900 border border-stone-300 hover:bg-stone-100 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-stone-900">
-          Mostrar Mais Projetos
-        </button>
-        <button id="show-less-btn" class="hidden px-8 py-3 w-full sm:w-auto text-sm font-medium rounded-sm transition-colors bg-stone-100 text-stone-600 border border-transparent hover:bg-stone-200 hover:text-stone-900 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-stone-900">
-          Mostrar Menos
-        </button>
-      </div>
-      <div class="mt-16 text-center fade-up delay-300">
-
-    </div>
-  </section>
-
-  <section id="depoimentos" class="py-20 bg-stone-100 overflow-hidden">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-12 text-center fade-up">
-      <h2 class="font-serif text-3xl md:text-4xl font-semibold text-stone-900 mb-4">O que dizem nossos clientes</h2>
-      <p class="text-stone-600">A satisfação de quem já transformou seu lar conosco.</p>
-    </div>
-    
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative fade-up delay-100">
-      <div class="overflow-hidden w-full pb-8 pt-4" id="carousel-viewport">
-        <div id="carousel-track" class="flex gap-6 w-max">
-          
-          <div class="carousel-card flex-shrink-0 w-[85vw] sm:w-[400px] p-8 bg-white border border-stone-200 rounded-xl shadow-md relative group">
-            <svg class="absolute top-6 right-6 w-12 h-12 text-stone-100 transition-colors group-hover:text-stone-200" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
-            <div class="relative z-10 flex flex-col justify-between h-full">
-              <div>
-                <div class="flex text-yellow-500 mb-5">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="mr-1"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="mr-1"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="mr-1"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="mr-1"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                </div>
-                <p class="text-stone-600 mb-8 italic leading-relaxed">"Este mês minha cozinha foi montada pela equipe da Zatti e estou me sentindo realizada, cada pedacinho planejado com carinho, montado do jeitinho que eu esperava..."</p>
-              </div>
-              <div class="flex items-center mt-auto">
-                <div class="w-10 h-10 rounded-full bg-stone-900 text-white flex items-center justify-center font-serif font-bold mr-3">SB</div>
-                <div>
-                  <p class="font-medium text-stone-900 text-sm">Silvia Di Buenno</p>
-                  <p class="text-xs text-stone-500 uppercase tracking-wide">Avaliação do Google</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="carousel-card flex-shrink-0 w-[85vw] sm:w-[400px] p-8 bg-white border border-stone-200 rounded-xl shadow-md relative group">
-            <svg class="absolute top-6 right-6 w-12 h-12 text-stone-100 transition-colors group-hover:text-stone-200" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
-            <div class="relative z-10 flex flex-col justify-between h-full">
-              <div>
-                <div class="flex text-yellow-500 mb-5">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="mr-1"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="mr-1"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="mr-1"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="mr-1"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                </div>
-                <p class="text-stone-600 mb-8 italic leading-relaxed">"Eu não tenho palavras para expressar minha satisfação com a Zatti ambientes. A Patrícia do início ao fim foi super atenciosa dando atenção a cada detalhe. Qualidade impecável!"</p>
-              </div>
-              <div class="flex items-center mt-auto">
-                <div class="w-10 h-10 rounded-full bg-stone-900 text-white flex items-center justify-center font-serif font-bold mr-3">CS</div>
-                <div>
-                  <p class="font-medium text-stone-900 text-sm">Carol Schmidt</p>
-                  <p class="text-xs text-stone-500 uppercase tracking-wide">Avaliação do Google</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="carousel-card flex-shrink-0 w-[85vw] sm:w-[400px] p-8 bg-white border border-stone-200 rounded-xl shadow-md relative group">
-            <svg class="absolute top-6 right-6 w-12 h-12 text-stone-100 transition-colors group-hover:text-stone-200" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
-            <div class="relative z-10 flex flex-col justify-between h-full">
-              <div>
-                <div class="flex text-yellow-500 mb-5">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="mr-1"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="mr-1"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="mr-1"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="mr-1"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                </div>
-                <p class="text-stone-600 mb-8 italic leading-relaxed">"Fui muito bem atendido pelo Lucas, me entregaram os móveis dentro do prazo e a qualidade no geral me agradou muito. Recomendo toda a equipe."</p>
-              </div>
-              <div class="flex items-center mt-auto">
-                <div class="w-10 h-10 rounded-full bg-stone-900 text-white flex items-center justify-center font-serif font-bold mr-3">RA</div>
-                <div>
-                  <p class="font-medium text-stone-900 text-sm">Ricardo Almeida</p>
-                  <p class="text-xs text-stone-500 uppercase tracking-wide">Avaliação do Google</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="carousel-card flex-shrink-0 w-[85vw] sm:w-[400px] p-8 bg-white border border-stone-200 rounded-xl shadow-md relative group">
-            <svg class="absolute top-6 right-6 w-12 h-12 text-stone-100 transition-colors group-hover:text-stone-200" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
-            <div class="relative z-10 flex flex-col justify-between h-full">
-              <div>
-                <div class="flex text-yellow-500 mb-5">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="mr-1"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="mr-1"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="mr-1"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="mr-1"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                </div>
-                <p class="text-stone-600 mb-8 italic leading-relaxed">"Confiança total no serviço Da Zatti simplesmente serviços de extrema qualidade! Suporte e tudo que você possa imaginar! Ja tinha desenhado minha loja com eles, e pela qualidade e confiança que me passaram mobiliei minha casa! Atendimento fora da curva! Recomendo de olhos fechados!"</p>
-              </div>
-              <div class="flex items-center mt-auto">
-                <div class="w-10 h-10 rounded-full bg-stone-900 text-white flex items-center justify-center font-serif font-bold mr-3">RP</div>
-                <div>
-                  <p class="font-medium text-stone-900 text-sm">Ruan Paulo</p>
-                  <p class="text-xs text-stone-500 uppercase tracking-wide">Avaliação do Google</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="carousel-card flex-shrink-0 w-[85vw] sm:w-[400px] p-8 bg-white border border-stone-200 rounded-xl shadow-md relative group">
-            <svg class="absolute top-6 right-6 w-12 h-12 text-stone-100 transition-colors group-hover:text-stone-200" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
-            <div class="relative z-10 flex flex-col justify-between h-full">
-              <div>
-                <div class="flex text-yellow-500 mb-5">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="mr-1"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="mr-1"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="mr-1"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="mr-1"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                </div>
-                <p class="text-stone-600 mb-8 italic leading-relaxed">"Excelente experiência com a Zatti Ambientes Planejados! Desde o primeiro atendimento na loja até a finalização da montagem, tudo correu muito bem. O projeto superou minhas expectativas, aproveitando cada espaço de forma inteligente. A entrega foi pontual e os montadores foram muito caprichosos e limpos. Móveis de altíssima qualidade. Recomendo de olhos fechados!
-"</p>
-              </div>
-              <div class="flex items-center mt-auto">
-                <div class="w-10 h-10 rounded-full bg-stone-900 text-white flex items-center justify-center font-serif font-bold mr-3">JA</div>
-                <div>
-                  <p class="font-medium text-stone-900 text-sm">Juliana Antunes</p>
-                  <p class="text-xs text-stone-500 uppercase tracking-wide">Avaliação do Google</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="carousel-card flex-shrink-0 w-[85vw] sm:w-[400px] p-8 bg-white border border-stone-200 rounded-xl shadow-md relative group">
-            <svg class="absolute top-6 right-6 w-12 h-12 text-stone-100 transition-colors group-hover:text-stone-200" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
-            <div class="relative z-10 flex flex-col justify-between h-full">
-              <div>
-                <div class="flex text-yellow-500 mb-5">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="mr-1"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="mr-1"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="mr-1"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="mr-1"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                </div>
-                <p class="text-stone-600 mb-8 italic leading-relaxed">"Atendimento excelente, a Patricia me ajudou em todos os detalhes sempre buscando conforto e principalmente praticidade. Minha cozinha ficou linda com os espaços bem distribuídos, o material de extrema qualidade 100% MDF e revestimento super resistente."</p>
-              </div>
-              <div class="flex items-center mt-auto">
-                <div class="w-10 h-10 rounded-full bg-stone-900 text-white flex items-center justify-center font-serif font-bold mr-3">AP</div>
-                <div>
-                  <p class="font-medium text-stone-900 text-sm">Amanda Prestes</p>
-                  <p class="text-xs text-stone-500 uppercase tracking-wide">Avaliação do Google</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </div>
-    <div class="mt-16 text-center fade-up delay-300">
-        <a href="https://www.google.com/search?q=Zatti+Ambientes+planejados&sca_esv=a0464d9551b247bc&biw=1920&bih=945&sxsrf=ANbL-n4FmpPW7Q9XySUgvZmrGKRrGSmoVg%3A1775587323666&ei=-0_Vac6qKIGAhuMPgt2b6AE&ved=0ahUKEwiOlMedstyTAxUBgGEGHYLuBh0Q4dUDCBE&uact=5&oq=Zatti+Ambientes+planejados&gs_lp=Egxnd3Mtd2l6LXNlcnAiGlphdHRpIEFtYmllbnRlcyBwbGFuZWphZG9zMgQQIxgnMg0QLhivARjHARiOBRgnMgIQJjIFEAAY7wUyBRAAGO8FMgUQABjvBTIIEAAYgAQYogRImAdQAFiTBnAAeACQAQCYAZUBoAHlCaoBBDAuMTC4AQPIAQD4AQGYAgqgAr0KmAMAkgcEMC4xMKAHmmyyBwQwLjEwuAe9CsIHBTItOS4xyAc9gAgB&sclient=gws-wiz-serp#lrd=0x94dce15585aec8fd:0x12555fa0b5ae795d,1,,,," target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-stone-600 hover:text-stone-900 font-medium transition-colors group">
-          <span class="underline underline-offset-8 decoration-stone-300 group-hover:decoration-stone-900 transition-colors duration-300">
-            Veja mais Avaliações
-          </span>
-          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ml-2 transform group-hover:translate-x-1 transition-transform duration-300"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-        </a>
-      </div>
-  </section>
-  <footer id="contato" class="bg-stone-900 pt-20 pb-10 border-t border-stone-700 text-stone-400">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-16 mb-16">
-        
-        <div class="fade-up">
-          <h2 class="font-serif text-3xl font-semibold text-white mb-6">Vamos transformar o seu ambiente!</h2>
-          <p class="text-stone-400 mb-8 max-w-md">Visite nosso escritório ou entre em contato para agendar uma consultoria com nossos especialistas.</p>
-          
-          <div class="space-y-6 mb-8">
-            <div class="flex items-center">
-              <div class="bg-stone-800 p-3 rounded-sm mr-4 text-white">
-                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              </div>
-              <div>
-                <span class="block text-xs uppercase tracking-wide text-stone-500">Telefone / Whatsapp</span>
-                <p class="text-white font-medium">(41) 99645-2421</p>
-              </div>
-            </div>
-            
-            <div class="flex items-center">
-              <div class="bg-stone-800 p-3 rounded-sm mr-4 text-white">
-                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-              </div>
-              <div>
-                <span class="block text-xs uppercase tracking-wide text-stone-500">E-mail</span>
-                <p class="text-white font-medium">zattiambientesplanejados@gmail.com</p>
-              </div>
-            </div>
-
-            <div class="flex items-center">
-              <div class="bg-stone-800 p-3 rounded-sm mr-4 text-white">
-                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-              </div>
-              <div>
-                <span class="block text-xs uppercase tracking-wide text-stone-500">Endereço</span>
-                <p class="text-white font-medium">Av. Ver. Toaldo Túlio 2532 - Sala 01</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="w-full rounded-sm overflow-hidden border border-stone-800 bg-stone-900">
-            <iframe 
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3603.7617114993504!2d-49.35347422378548!3d-25.41278577757288!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94dce15585aec8fd%3A0x12555fa0b5ae795d!2sZatti%20Ambientes%20Planejados!5e0!3m2!1spt-BR!2sbr!4v1771988872487!5m2!1spt-BR!2sbr" 
-              class="w-full h-64" 
-              style="border:0;" 
-              allowfullscreen="" 
-              loading="lazy" 
-              referrerpolicy="no-referrer-when-downgrade">
-            </iframe>
-          </div>
-        </div>
-        
-        <div class="fade-up delay-100 bg-stone-900 p-8 rounded-sm border border-stone-700 flex flex-col justify-between">
-          <div>
-            <h3 class="font-serif text-2xl font-medium text-white mb-6 flex items-center">
-              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" class="mr-3 text-stone-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-              Horário de Funcionamento
-            </h3>
-            
-            <ul class="space-y-4 mb-8">
-              <li class="flex justify-between items-center border-b border-stone-800 pb-3">
-                <span class="text-stone-400">Segunda a Sexta</span>
-                <span class="text-white font-medium">08:00 às 18:00</span>
-              </li>
-              <li class="flex justify-between items-center border-b border-stone-800 pb-3">
-                <span class="text-stone-400">Sábado</span>
-                <span class="text-white font-medium">09:00 às 13:00</span>
-              </li>
-              <li class="flex justify-between items-center pb-2">
-                <span class="text-stone-400">Domingo</span>
-                <span class="text-stone-500 font-medium italic">Fechado</span>
-              </li>
-              <br>
-              <span class="text-stone-500 font-medium italic">Atendimento apenas com horário marcado*</span>
+      <section class="section paper why" id="porque">
+        <div class="wrap why-grid">
+          <figure class="why-media" data-reveal="img">
+            <img
+              src="/img/capas/sobre-cozinha-jantar-760.webp"
+              srcset="
+                /img/capas/sobre-cozinha-jantar-760.webp 570w,
+                /img/capas/sobre-cozinha-jantar.webp 1200w
+              "
+              sizes="(max-width:900px) 100vw, 44vw"
+              width="1200"
+              height="1600"
+              alt="Cozinha integrada à sala de jantar com marcenaria Zatti"
+              loading="lazy"
+              decoding="async"
+            />
+          </figure>
+          <div class="why-body">
+            <p class="eyebrow" data-reveal>Excelência em cada detalhe</p>
+            <h2 data-reveal style="--d: 1">Por que escolher a Zatti</h2>
+            <ul class="why-list">
+              <li data-reveal style="--d: 2"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8.3 12.2 2.5 2.5 4.9-5"/></svg><div><h3>Um consultor do início ao fim</h3><p>Quem te atende na primeira conversa acompanha o projeto, a fabricação, a montagem e o pós-venda.</p></div></li>
+              <li data-reveal style="--d: 3"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8.3 12.2 2.5 2.5 4.9-5"/></svg><div><h3>Projeto 3D antes de produzir</h3><p>Você vê e aprova o ambiente antes de qualquer peça ser fabricada.</p></div></li>
+              <li data-reveal style="--d: 4"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8.3 12.2 2.5 2.5 4.9-5"/></svg><div><h3>Materiais e ferragens de qualidade</h3><p>MDF de 15 e 18 mm de marcas como Arauco, Sudati, Guararapes e Greenplac, com ferragens de fechamento suave e 5 anos de garantia em contrato.</p></div></li>
+              <li data-reveal style="--d: 5"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9Z"/></svg><div><h3>Nota <span data-google-nota>5,0</span> no Google</h3><p>Veja o que os clientes contam sobre os projetos e o atendimento.</p><a class="btn btn-line btn-sm" href="#avaliacoes">Ver avaliações</a></div></li>
             </ul>
-          </div>     
-          <div>
-            <h4 class="text-sm font-medium text-stone-500 uppercase tracking-wider mb-4">Entre em contato</h4>
-            <div class="flex space-x-3">
-              <a href="https://www.instagram.com/zattiambientesplanejados/" class="bg-stone-800 p-3 rounded-sm text-white hover:bg-white hover:text-stone-900 transition-colors duration-300">
-                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
-              </a>
-              <a href="https://www.facebook.com/zattiambientesplanejados" class="bg-stone-800 p-3 rounded-sm text-white hover:bg-white hover:text-stone-900 transition-colors duration-300">
-                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
-              </a>
-              <a href="https://wa.me/5541996452421" class="bg-stone-800 p-3 rounded-sm text-white hover:bg-white hover:text-stone-900 transition-colors duration-300">
-                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section flow-sec" id="processo">
+        <div class="wrap">
+          <div class="head" data-reveal>
+            <h2>Como funciona</h2>
+            <p class="muted">Do primeiro contato ao pós-venda, sempre com o mesmo consultor.</p>
+          </div>
+          <ol class="flow" data-flow>
+            <li><span class="flow-n">01</span><h3>Atendimento</h3><p>Conversa pelo WhatsApp e visita com hora marcada para entender o espaço e a sua rotina.</p></li>
+            <li><span class="flow-n">02</span><h3>Projeto 3D</h3><p>O ambiente é desenhado e apresentado em 3D, com materiais e medidas aprovados com você.</p></li>
+            <li><span class="flow-n">03</span><h3>Fabricação</h3><p>Produção em fábrica parceira, seguindo o detalhamento aprovado. Entrega em até 35 dias úteis.</p></li>
+            <li><span class="flow-n">04</span><h3>Montagem</h3><p>De 3 a 5 dias úteis por ambiente, com cuidado com o imóvel e conferência de cada acabamento.</p></li>
+            <li><span class="flow-n">05</span><h3>Pós-venda</h3><p>O mesmo consultor segue disponível para suporte e ajustes.</p></li>
+          </ol>
+          <!-- RENDER × OBRA: salve o render 3D como img/processo/render-3d.webp e a foto da obra pronta (mesmo ambiente, mesmo ângulo)
+               como img/processo/obra.webp. Enquanto os dois arquivos não existirem, este bloco fica escondido sozinho. -->
+          <figure class="cmp" data-compare data-reveal>
+            <div class="cmp-stage">
+              <div class="cmp-photo"><img src="/img/processo/obra.webp" alt="Ambiente pronto, fotografado depois da montagem" decoding="async" /></div>
+              <div class="cmp-render"><img src="/img/processo/render-3d.webp" alt="Render 3D do mesmo ambiente, apresentado antes da fabricação" decoding="async" /></div>
+              <span class="cmp-tag cmp-tag-l">Projeto 3D</span><span class="cmp-tag cmp-tag-r">Obra entregue</span>
+              <span class="cmp-handle" aria-hidden="true"></span>
+              <input type="range" min="0" max="100" value="50" aria-label="Arraste para comparar o projeto 3D com a obra pronta" />
+            </div>
+            <figcaption>O que você aprova no 3D é o que chega na sua casa. Arraste para comparar.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section portfolio" id="portfolio" data-portfolio style="padding-inline: 0">
+        <div class="wrap">
+          <div class="head" data-reveal>
+            <h2>Projetos recentes</h2>
+            <p class="muted">Toque em uma foto para ampliar.</p>
+          </div>
+          <div class="pf-chips" data-portfolio-filters role="group" aria-label="Filtrar projetos" data-reveal style="--d: 1"></div>
+        </div>
+        <div class="reel" data-reel data-portfolio-reel tabindex="0" aria-label="Projetos; role para os lados" data-reveal style="--d: 2"></div>
+        <noscript><p class="wrap">Veja todos os projetos na <a href="/projetos/">página de projetos</a>.</p></noscript>
+        <div class="wrap reel-controls">
+          <div class="reel-buttons">
+            <button type="button" data-reel-dir="-1" aria-label="Projetos anteriores">←</button
+            ><button type="button" data-reel-dir="1" aria-label="Próximos projetos">→</button>
+          </div>
+          <div class="pf-links">
+            <a class="link" href="/projetos/" data-portfolio-all><span>Ver todos os projetos</span> <span aria-hidden="true">→</span></a>
+            <a class="btn btn-line btn-sm" href="https://www.instagram.com/zattiambientesplanejados/" target="_blank" rel="noopener noreferrer" data-event="instagram_click" data-location="home_portfolio"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.9" fill="currentColor" stroke="none"/></svg><span>Mais no Instagram</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section raised reviews2" id="avaliacoes" style="padding-inline: 0">
+        <div class="wrap">
+          <div class="head" data-reveal>
+            <h2>Quem já recebeu a Zatti</h2>
+            <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span> <span data-google-nota>5,0</span> no Google · <span data-google-total>109</span> avaliações</p>
+          </div>
+        </div>
+        <div class="reel rv-track" data-reel data-loop data-reviews tabindex="0" aria-label="Avaliações de clientes no Google; role para os lados" data-reveal style="--d: 1"></div>
+        <div class="wrap reel-controls">
+          <div class="reel-buttons">
+            <button type="button" data-reel-dir="-1" aria-label="Avaliações anteriores">←</button
+            ><button type="button" data-reel-dir="1" aria-label="Próximas avaliações">→</button>
+          </div>
+          <a class="btn btn-sm" href="#" data-google-todas target="_blank" rel="noopener noreferrer" data-event="reviews_click" data-location="home">Ver todas as avaliações no Google</a>
+        </div>
+      </section>
+
+      <section class="section paper" id="contato">
+        <span id="projeto" aria-hidden="true"></span>
+        <div class="wrap visit">
+          <div class="visit-intro" data-reveal>
+            <h2>Fale com a Zatti</h2>
+            <p class="lead">Atendimento somente com horário marcado, sempre com o mesmo consultor do primeiro contato ao pós-venda.</p>
+            <ul class="contact-list">
+              <li><a href="tel:+5541996452421" data-event="phone_click" data-location="home_contact"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h3.5l1.6 4.2-2.2 1.4a11 11 0 0 0 6.5 6.5l1.4-2.2L20 15.5V19a1.5 1.5 0 0 1-1.6 1.5A16.5 16.5 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4Z" /></svg><span><small>Telefone</small>(41) 99645-2421</span></a></li>
+              <li><a href="mailto:zattiambientesplanejados@gmail.com" data-event="email_click" data-location="home_contact"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="m4 7 8 6 8-6"/></svg><span><small>E-mail</small>zattiambientesplanejados@gmail.com</span></a></li>
+              <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Zatti%20Ambientes%20Planejados%20Av.%20Ver.%20Toaldo%20T%C3%BAlio%202532%20Curitiba" target="_blank" rel="noopener noreferrer" data-event="directions_click" data-location="home_contact"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></svg><span><small>Endereço</small>Av. Ver. Toaldo Túlio, 2532 – sala 01, São Braz, Curitiba – PR</span></a></li>
+            </ul>
+            <div class="actions">
+              <a class="btn" href="https://wa.me/5541996452421?text=Ol%C3%A1%21%20Conheci%20a%20Zatti%20pelo%20site%20e%20gostaria%20de%20conversar%20com%20um%20consultor%20sobre%20um%20projeto%20sob%20medida." target="_blank" rel="noopener noreferrer" data-event="whatsapp_click" data-location="home_contact" data-quote-target><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8 8 0 0 1-11.7 7.1L4 20l1.4-4.3A8 8 0 1 1 20 11.5Z" /><path d="M9 8.2c.4 3.4 2.1 5.1 5.6 5.6" /></svg><span>Pedir orçamento no WhatsApp</span></a>
+            </div>
+            <div class="social">
+              <a href="https://www.instagram.com/zattiambientesplanejados/" target="_blank" rel="noopener noreferrer" data-event="instagram_click" data-location="home_contact"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.9" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a>
+              <a href="https://www.facebook.com/p/Zatti-Ambientes-Planejados-61577355928391/" target="_blank" rel="noopener noreferrer" data-event="facebook_click" data-location="home_contact"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 8.5H16V5.2h-2a3.6 3.6 0 0 0-3.6 3.6v2.1H8.5v3.2h1.9V21h3.3v-6.9h2.2l.4-3.2h-2.6V9.3c0-.5.3-.8.8-.8Z"/></svg><span>Facebook</span></a>
+            </div>
+          </div>
+          <div class="visit-card" data-reveal style="--d: 1">
+            <div class="visit-map">
+              <iframe
+                class="map"
+                width="600"
+                height="360"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3603.7617114993504!2d-49.35347422378548!3d-25.41278577757288!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94dce15585aec8fd%3A0x12555fa0b5ae795d!2sZatti%20Ambientes%20Planejados!5e0!3m2!1spt-BR!2sbr!4v1771988872487!5m2!1spt-BR!2sbr"
+                title="Localização da Zatti Ambientes Planejados no Google Maps"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="visit-info">
+              <div class="visit-block">
+                <h3>Escritório</h3>
+                <address>
+                  Av. Ver. Toaldo Túlio, 2532 – sala 01<br />São Braz,
+                  Curitiba – PR
+                </address>
+                <a
+                  class="link"
+                  href="https://www.google.com/maps/search/?api=1&amp;query=Zatti%20Ambientes%20Planejados%20Av.%20Ver.%20Toaldo%20T%C3%BAlio%202532%20Curitiba"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-event="directions_click"
+                  data-location="home_visit"
+                  >Como chegar</a
+                >
+              </div>
+              <div class="visit-block">
+                <div class="visit-head">
+                  <h3>Horário</h3>
+                  <span class="open-status" data-open-status hidden></span>
+                </div>
+                <dl class="hours" data-hours>
+                  <div data-days="1-5">
+                    <dt>Segunda a sexta</dt>
+                    <dd>9h às 19h</dd>
+                  </div>
+                  <div data-days="6">
+                    <dt>Sábado</dt>
+                    <dd>9h às 12h</dd>
+                  </div>
+                  <div data-days="0">
+                    <dt>Domingo</dt>
+                    <dd>Fechado</dd>
+                  </div>
+                </dl>
+                <p class="visit-appt">Atendimento com hora marcada.</p>
+              </div>
             </div>
           </div>
         </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-cols">
+          <div>
+            <h3>Site</h3>
+            <ul>
+              <li><a href="/">Início</a></li>
+              <li><a href="/projetos/">Projetos</a></li>
+              <li><a href="/sobre/">Sobre</a></li>
+              <li><a href="/contato/">Contato</a></li>
+              <li><a href="/blog/">Artigos</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Ambientes que atendemos</h3>
+            <ul>
+              <li><a href="/cozinhas-planejadas/">Cozinhas planejadas</a></li>
+              <li><a href="/dormitorios-planejados/">Dormitórios planejados</a></li>
+              <li><a href="/salas-planejadas/">Salas e painéis</a></li>
+              <li><a href="/penteadeiras-planejadas/">Penteadeiras</a></li>
+              <li><a href="/banheiros-planejados/">Banheiros e lavabos</a></li>
+              <li><a href="/area-externa-planejada/">Área externa e gourmet</a></li>
+              <li><a href="/studios-planejados/">Studios</a></li>
+              <li><a href="/moveis-corporativos/">Móveis corporativos</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Contato</h3>
+            <ul>
+              <li><a href="https://wa.me/5541996452421?text=Ol%C3%A1%21%20Conheci%20a%20Zatti%20pelo%20site%20e%20gostaria%20de%20conversar%20com%20um%20consultor%20sobre%20um%20projeto%20sob%20medida." target="_blank" rel="noopener noreferrer" data-event="whatsapp_click" data-location="footer">WhatsApp (41) 99645-2421</a></li>
+              <li><a href="tel:+5541996452421" data-event="phone_click" data-location="footer">Ligar: (41) 99645-2421</a></li>
+              <li><a href="mailto:zattiambientesplanejados@gmail.com" data-event="email_click" data-location="footer">zattiambientesplanejados@gmail.com</a></li>
+              <li><a href="https://www.instagram.com/zattiambientesplanejados/" target="_blank" rel="noopener noreferrer" data-event="instagram_click" data-location="footer">Instagram</a></li>
+              <li><a href="https://www.facebook.com/p/Zatti-Ambientes-Planejados-61577355928391/" target="_blank" rel="noopener noreferrer" data-event="facebook_click" data-location="footer">Facebook</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Escritório</h3>
+            <ul>
+              <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Zatti%20Ambientes%20Planejados%20Av.%20Ver.%20Toaldo%20T%C3%BAlio%202532%20Curitiba" target="_blank" rel="noopener noreferrer" data-event="directions_click" data-location="footer">Av. Ver. Toaldo Túlio, 2532 – sala 01<br />São Braz, Curitiba – PR</a></li>
+              <li class="muted">Seg. a sex. 9h às 19h · Sáb. 9h às 12h</li>
+              <li class="muted">Atendimento com hora marcada</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <a
+            class="brand"
+            href="/"
+            aria-label="Zatti Ambientes Planejados, página inicial"
+            ><span class="wordmark">ZATTI</span
+            ><span class="brand-sub">Ambientes Planejados</span></a
+          >
+          <div class="footer-legal">
+            <span>© 2026 Zatti Ambientes Planejados</span
+            ><span>CNPJ 42.427.883/0001-60</span
+            ><a href="/privacidade/">Privacidade</a
+            ><button id="privacy-settings" type="button" hidden>
+              Preferências de cookies
+            </button>
+          </div>
+        </div>
       </div>
-      
-      
-<div class="flex flex-col md:flex-row justify-between items-center border-t border-stone-800 pt-8 mt-8">
-
-  <div class="mb-4 md:mb-0 flex flex-col items-center md:items-start">
-
-    <div class="flex items-center">
-      <span class="font-serif text-2xl font-semibold tracking-tight text-white">ZATTI</span>
-      <span class="ml-2 text-sm font-medium text-stone-500 uppercase tracking-widest">Ambientes Planejados</span>
+    </footer>
+    <div
+      class="consent"
+      id="consent"
+      role="region"
+      aria-label="Preferências de privacidade"
+      hidden
+    >
+      <strong>Preferências de privacidade</strong>
+      <p>
+        Com sua autorização, usamos ferramentas opcionais de análise para
+        melhorar o site. <a class="link" href="/privacidade/">Saiba mais</a>.
+      </p>
+      <div class="actions">
+        <button class="btn" id="consent-yes" type="button">
+          Aceitar análises</button
+        ><button class="btn btn-line" id="consent-no" type="button">
+          Recusar
+        </button>
+      </div>
     </div>
-
-    <p class="mt-2 text-xs text-stone-400">
-      CNPJ: 42.427.883/0001-60
-    </p>
-
-  </div>
-
-  <p class="text-sm text-center md:text-left text-stone-500">
-    &copy; 2026 Zatti Ambientes Planejados. Todos os direitos reservados.
-  </p>
-
-</div>
-</div>
-</footer>
-
-
-  <script>
-    // 1. Menu Mobile Toggle
-    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-    const mobileMenu = document.getElementById('mobile-menu');
-    const iconMenu = document.getElementById('icon-menu');
-    const iconClose = document.getElementById('icon-close');
-    const mobileLinks = document.querySelectorAll('.mobile-link');
-
-    function toggleMenu() {
-      mobileMenu.classList.toggle('hidden');
-      iconMenu.classList.toggle('hidden');
-      iconClose.classList.toggle('hidden');
-    }
-
-    mobileMenuBtn.addEventListener('click', toggleMenu);
-    mobileLinks.forEach(link => {
-      link.addEventListener('click', () => {
-        if (!mobileMenu.classList.contains('hidden')) toggleMenu();
-      });
-    });
-
-    // 2. Efeito Reveal on Scroll (Fade Up)
-    document.addEventListener('DOMContentLoaded', () => {
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('visible');
-            // Opcional: Descomente a linha abaixo para animar apenas uma vez
-            // observer.unobserve(entry.target); 
-          }
-        });
-      }, { threshold: 0.1, rootMargin: "0px 0px -50px 0px" });
-
-      document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
-    });
-
-    // 3. Sistema de Filtro do Portfólio com "Mostrar Mais" e "Mostrar Menos"
-    const filterBtns = document.querySelectorAll('.filter-btn');
-    const portfolioItems = Array.from(document.querySelectorAll('.portfolio-item'));
-    const portfolioSection = document.getElementById('portfolio'); // Pegamos a seção para o scroll
-    const loadMoreBtn = document.getElementById('load-more-btn');
-    const showLessBtn = document.getElementById('show-less-btn');
-
-    let currentFilter = 'Todos';
-    const itemsPerPage = 6; // Mostra 6 por padrão
-    let visibleCount = itemsPerPage;
-
-    function updatePortfolio() {
-      // 1. Filtra os itens que correspondem à categoria atual
-      const matchedItems = portfolioItems.filter(item => {
-        return currentFilter === 'Todos' || item.getAttribute('data-category') === currentFilter;
-      });
-
-      // 2. Esconde todos os itens primeiro
-      portfolioItems.forEach(item => {
-        item.style.display = 'none';
-        item.style.opacity = '0';
-        item.style.transform = 'scale(0.95)';
-      });
-
-      // 3. Pega apenas a fatia de itens que deve aparecer agora
-      const itemsToShow = matchedItems.slice(0, visibleCount);
-      
-      // 4. Mostra os itens com a animação
-      itemsToShow.forEach((item, index) => {
-        item.style.display = 'block';
-        setTimeout(() => { 
-          item.style.opacity = '1'; 
-          item.style.transform = 'scale(1)'; 
-        }, 50);
-      });
-
-      // 5. Controle do botão "Mostrar Mais"
-      if (matchedItems.length > visibleCount) {
-        loadMoreBtn.classList.remove('hidden');
-      } else {
-        loadMoreBtn.classList.add('hidden');
-      }
-
-      // 6. Controle do botão "Mostrar Menos"
-      if (visibleCount > itemsPerPage) {
-        showLessBtn.classList.remove('hidden');
-      } else {
-        showLessBtn.classList.add('hidden');
-      }
-    }
-
-    // Evento de clique nos botões de filtro
-    filterBtns.forEach(btn => {
-      btn.addEventListener('click', () => {
-        currentFilter = btn.getAttribute('data-filter');
-        visibleCount = itemsPerPage; // Reseta a contagem ao trocar de categoria
-
-        // Atualiza a aparência visual dos botões
-        filterBtns.forEach(b => {
-          b.classList.remove('bg-stone-900', 'text-white');
-          b.classList.add('bg-white', 'text-stone-600', 'border', 'border-stone-200');
-        });
-        btn.classList.remove('bg-white', 'text-stone-600', 'border', 'border-stone-200');
-        btn.classList.add('bg-stone-900', 'text-white');
-
-        updatePortfolio();
-      });
-    });
-
-    // Evento de clique no botão "Mostrar Mais"
-    loadMoreBtn.addEventListener('click', () => {
-      visibleCount += itemsPerPage; // Aumenta o limite
-      updatePortfolio();
-    });
-
-    // Evento de clique no botão "Mostrar Menos"
-    showLessBtn.addEventListener('click', () => {
-      visibleCount = itemsPerPage; // Volta pro padrão (6)
-      updatePortfolio();
-      
-      // Rola a tela suavemente de volta para os filtros do portfólio
-      // O offset de -100 compensa o tamanho do menu fixo (navbar) lá em cima
-      const yOffset = -100; 
-      const y = portfolioSection.getBoundingClientRect().top + window.scrollY + yOffset;
-      window.scrollTo({top: y, behavior: 'smooth'});
-    });
-
-    // Executa a função logo que a página carregar
-    window.addEventListener('DOMContentLoaded', () => {
-      updatePortfolio();
-    });
-
-    // Evento de clique no botão "Mostrar Mais"
-    loadMoreBtn.addEventListener('click', () => {
-      visibleCount += itemsPerPage; // Aumenta o limite para mostrar +3
-      updatePortfolio();
-    });
-
-    // Executa a função logo que a página carregar para configurar a vista inicial
-    window.addEventListener('DOMContentLoaded', () => {
-      updatePortfolio();
-    });
-
-    // 4. Lógica do Carrossel de Depoimentos (Passa um por vez)
-    const track = document.getElementById('carousel-track');
-    let isMoving = false;
-
-    function moveCarousel() {
-      if (isMoving || !track || track.children.length === 0) return;
-      isMoving = true;
-
-      // Pega o primeiro cartão e a distância que precisamos mover
-      const firstCard = track.children[0];
-      const gap = 24; // O equivalente a gap-6 do Tailwind (1.5rem = 24px)
-      const moveDistance = firstCard.offsetWidth + gap;
-
-      // Aplica a transição e move a trilha para a esquerda
-      track.style.transition = 'transform 0.6s cubic-bezier(0.4, 0, 0.2, 1)';
-      track.style.transform = `translateX(-${moveDistance}px)`;
-
-      // Quando a transição terminar, reorganiza os elementos silenciosamente
-      setTimeout(() => {
-        // Remove a transição momentaneamente para voltar ao eixo original sem piscar
-        track.style.transition = 'none';
-        
-        // Joga o primeiro cartão lá para o final da fila (cria o loop infinito)
-        track.appendChild(firstCard); 
-        
-        // Reseta a posição da trilha
-        track.style.transform = 'translateX(0)';
-        
-        // Libera para o próximo movimento
-        isMoving = false;
-      }, 600); // 600ms igual ao tempo da transição no CSS
-    }
-
-    // Passa para o próximo cartão a cada 4 segundos
-    setInterval(moveCarousel, 4000);
-
-    // 5. Lógica da Tela de Entrada (Splash Screen)
-    window.addEventListener('load', () => {
-      const splashScreen = document.getElementById('splash-screen');
-      
-      // Deixa a animação rolar por 2.2 segundos
-      setTimeout(() => {
-        // Remove a opacidade para sumir suavemente (fade out)
-        splashScreen.style.opacity = '0';
-        
-        // Remove o elemento do caminho depois que a transição de opacidade terminar
-        setTimeout(() => {
-          splashScreen.style.display = 'none';
-        }, 500); // 1000ms = 1 segundo de transição suave
-      }, 2000); 
-    });
-  </script>
-</body>
+    <dialog
+      class="lightbox"
+      id="gallery-dialog"
+      aria-labelledby="gallery-title"
+    >
+      <div class="lightbox-bar">
+        <div class="lb-text"><span id="gallery-title">Projeto</span><span id="gallery-meta"></span><span id="gallery-details" hidden></span></div
+        ><button type="button" data-close>Fechar</button>
+      </div>
+      <img alt="" />
+      <div class="lightbox-nav">
+        <button type="button" data-step="-1" aria-label="Imagem anterior">
+          Anterior</button
+        ><a
+          class="lightbox-cta"
+          data-photo-cta
+          href="https://wa.me/5541996452421"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-event="whatsapp_click"
+          data-location="lightbox"
+          ><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8 8 0 0 1-11.7 7.1L4 20l1.4-4.3A8 8 0 1 1 20 11.5Z" /><path d="M9 8.2c.4 3.4 2.1 5.1 5.6 5.6" /></svg><span>Quero um projeto assim</span></a
+        ><button type="button" data-step="1" aria-label="Próxima imagem">
+          Próxima
+        </button>
+      </div>
+    </dialog>
+    <nav class="mbar" aria-label="Ações rápidas" hidden>
+      <a class="mbar-alt" href="/projetos/"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg><span>Ver projetos</span></a
+      ><a
+        class="mbar-main" href="#contato"
+        data-event="quote_click"
+        data-location="mobile_bar" data-to-contact><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8 8 0 0 1-11.7 7.1L4 20l1.4-4.3A8 8 0 1 1 20 11.5Z" /><path d="M9 8.2c.4 3.4 2.1 5.1 5.6 5.6" /></svg><span>Pedir orçamento</span></a
+      >
+    </nav>
+  </body>
 </html>
